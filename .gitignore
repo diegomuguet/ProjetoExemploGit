@@ -1,0 +1,66 @@
+# =====================================================================
+# .gitignore - projeto Android (Android Studio + Gradle + Kotlin)
+# Regra do curso: versionar só o que é código e configuração do projeto.
+# Nada que dependa da máquina de quem está desenvolvendo.
+# =====================================================================
+
+# ---------- Android Studio / IntelliJ ----------
+# Configurações da IDE de cada pessoa (layout, caminhos, histórico).
+# Versionar isso quebra o ambiente de quem clona o projeto.
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ---------- Gradle ----------
+# Cache local do Gradle e tudo o que o build gera.
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Atenção: o wrapper do Gradle DEVE ir para o repositório.
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------- Kotlin ----------
+# Dados de sessão do compilador Kotlin 2.x.
+.kotlin/
+
+# ---------- Configuração local da máquina ----------
+# Caminho do Android SDK de cada pessoa. Nunca versionar.
+local.properties
+
+# ---------- Chaves e segredos ----------
+# Chaves de assinatura e arquivos com senhas ou tokens.
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+
+# ---------- Arquivos gerados pelo app ----------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+# Saída do "Generate Signed Bundle / APK" (não confundir com app/src/release).
+/app/release/
+/app/debug/
+
+# ---------- Logs, perfis e lint ----------
+*.log
+*.hprof
+lint/outputs/
+lint/tmp/
+
+# ---------- Sistema operacional ----------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*~
+*.swp
